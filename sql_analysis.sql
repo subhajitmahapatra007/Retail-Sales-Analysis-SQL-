@@ -2,12 +2,12 @@
    PROJECT: Retail Sales Business Analysis
    AUTHOR: Subhajit Mahapatra
    DATABASE: PostgreSQL
-   PURPOSE: Industry-level SQL analytics for Data Analyst portfolio
    ============================================================ */
 
-CREATE DATABASE projects_v2;
+CREATE DATABASE projects;
 
 CREATE SCHEMA IF NOT EXISTS retail_sales;
+
 SET search_path TO retail_sales;
 
 -- ============================================================
